@@ -282,7 +282,7 @@ if(location.protocol==="https:"){
       <a href="https://static.hamburg.de/fhh/bezirke/mitte/gesundheit/tuberkulose/quiz.html">Quiz</a>
       <a href="https://static.hamburg.de/fhh/bezirke/mitte/gesundheit/tuberkulose/info/fragebogen-und-infos.html#topics/de">Informationsseiten des Tuberkulose-Zentrums</a>
       <a href="https://www.hamburg.de/politik-und-verwaltung/bezirke/mitte/bezirksamt/impressum-66822" rel="noopener noreferrer" target="_blank">Impressum des Bezirksamts Hamburg-Mitte</a>
-      <p class="f-notice">Version 1.11 · <a href="https://www.goatcounter.com/help/privacy" rel="noopener noreferrer" target="_blank">GoatCounter</a> wird für eine datenschutzfreundliche Besucherstatistik verwendet.</p>
+      <p class="f-notice">Version 1.12 · <a href="https://www.goatcounter.com/help/privacy" rel="noopener noreferrer" target="_blank">GoatCounter</a> wird für eine datenschutzfreundliche Besucherstatistik verwendet.</p>
     </div>
   </div>
 </footer>
@@ -298,7 +298,7 @@ var N=[241,179,208,180,152,156,205,213,192];
 var INZ=[13.2,9.7,11.3,9.7,8.2,8.5,11.1,11.4,10.3];
 var MED=[37,32,38.5,38,35,39,34,35,38.5];
 var DE=[51,39,45,46,30,24,32,42,38];
-var NG=[241,178,208,180,152,156,205,213,192];
+var NG=[241,179,208,180,152,156,205,213,192];
 var MDR=[9,2,4,3,4,14,8,3,1];
 var K15=[15,6,11,8,12,5,19,15,9];
 var INZ_DE=[6.7,6.5,5.8,4.7,4.5,4.9,5.3,5.2];
@@ -584,8 +584,8 @@ function chartAnlass(){
 
 /* ---------- Betroffenes Organ ---------- */
 var ORG={
-  all:{t:'2018–2025',n:1482,lung:1147,ex:{lkex:116,pleura:62,wirbel:31,bauch:28,lkthor:27,knochen:23,zns:12,dissem:11,sonst:25}},
-  y2025:{t:'2025',n:190,lung:152,ex:{lkex:16,pleura:4,knochen:4,lkthor:4,bauch:4,wirbel:3,dissem:2,zns:1,sonst:0}}
+  all:{t:'2018–2025',n:1483,lung:1149,ex:{lkex:115,pleura:62,wirbel:31,bauch:28,lkthor:27,knochen:23,zns:12,dissem:11,sonst:25}},
+  y2025:{t:'2025',n:191,lung:154,ex:{lkex:16,pleura:3,knochen:4,lkthor:4,bauch:4,wirbel:3,dissem:2,zns:1,sonst:0}}
 };
 var ORG_L={lkex:'Lymphknoten außerhalb des Brustkorbs',pleura:'Pleura (Rippenfell)',wirbel:'Wirbelsäule',bauch:'Bauchfell/Magen-Darm',lkthor:'Lymphknoten im Brustkorb',knochen:'Knochen/Gelenke',zns:'Gehirn/Hirnhäute (ZNS)',dissem:'Disseminiert (mehrere Organe)',sonst:'Sonstige'};
 var orgSel='all';
@@ -625,9 +625,9 @@ function chartOrgan(){
 }
 
 /* ---------- Infektiosität der Lungentuberkulose ---------- */
-var INF_MIK=[null,null,67,63,31,57,75,69,62];
-var INF_KUL=[null,null,33,60,55,46,55,74,63];
-var INF_GES=[null,null,0,8,29,15,35,28,29];
+var INF_MIK=[null,null,72,63,31,57,75,69,62];
+var INF_KUL=[null,null,60,60,55,47,55,74,63];
+var INF_GES=[null,null,20,9,29,15,35,28,29];
 var INF_C=['#003063','#0b5cab','#9dc3e6','#d7dde4'];
 var INF_L=['Mikroskopisch offen','Kulturell offen','Geschlossen','Übrige'];
 function infVals(i){var r=N[i]-INF_MIK[i]-INF_KUL[i]-INF_GES[i];return [INF_MIK[i],INF_KUL[i],INF_GES[i],r]}
