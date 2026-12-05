@@ -203,7 +203,7 @@ if(location.protocol==="https:"){
 
     <section class="card" aria-labelledby="h-inf">
       <h2 id="h-inf"><span class="arrow">▸</span> Infektiosität der Lungentuberkulose</h2>
-      <p class="sub">Anteil an allen Fällen des Jahres, 2019–2025. Für 2017 und 2018 ist die Auswertung der Infektiosität nicht vorgenommen worden.</p>
+      <p class="sub">Anteil an allen Fällen des Jahres, 2019–2025. Für 2017 und 2018 ist die Auswertung der Infektiosität noch nicht vorgenommen worden.</p>
       <div class="kpis" id="inf-kpis"></div>
       <h3 style="margin:18px 0 4px;font-size:16px;color:var(--blue)">Je Jahr</h3>
       <div class="chart" id="c-inf" role="img" aria-label="Infektiosität der Lungentuberkulose je Jahr, Zahlen in der Tabelle am Ende der Seite"></div>
@@ -247,7 +247,7 @@ if(location.protocol==="https:"){
       <li>Die Vergleichszahlen für Deutschland stammen vom Robert Koch-Institut und liegen bis 2024 vor. Angaben zum Anlass der Diagnose gibt es für 2018 bis 2025; die Auswertung für 2017 ist noch nicht vorgenommen worden.</li>
       <li>Abweichungen zu den vom Robert Koch-Institut veröffentlichten Zahlen können durch unterschiedliche Stichtage der Datengrundlage entstehen. Der Stichtag des RKI ist jeweils der 28.02. des Folgejahres. Die Zahlen dieses Dashboards beruhen auf dem Datenstand Juli 2026 und können nachträglich erfasste oder korrigierte Fälle enthalten.</li>
       <li>Die Diagramme zeigen nur zusammengefasste Zahlen. Rückschlüsse auf einzelne Personen sind nicht möglich.</li>
-      <li>Angaben zum betroffenen Organ gibt es für 2018–2025 und 2025 einzeln. Die Infektiosität wurde ab 2019 ausgewertet; für 2017 und 2018 ist die Auswertung nicht vorgenommen worden.</li>
+      <li>Angaben zum betroffenen Organ gibt es für 2018–2025 und 2025 einzeln. Die Infektiosität wurde ab 2019 ausgewertet; für 2017 und 2018 ist die Auswertung noch nicht vorgenommen worden.</li>
       <li>Bei kleinen Fallzahlen können sich Anteile von Jahr zu Jahr stark ändern.</li>
     </ul>
     <details>
@@ -282,7 +282,7 @@ if(location.protocol==="https:"){
       <a href="https://static.hamburg.de/fhh/bezirke/mitte/gesundheit/tuberkulose/quiz.html">Quiz</a>
       <a href="https://static.hamburg.de/fhh/bezirke/mitte/gesundheit/tuberkulose/info/fragebogen-und-infos.html#topics/de">Informationsseiten des Tuberkulose-Zentrums</a>
       <a href="https://www.hamburg.de/politik-und-verwaltung/bezirke/mitte/bezirksamt/impressum-66822" rel="noopener noreferrer" target="_blank">Impressum des Bezirksamts Hamburg-Mitte</a>
-      <p class="f-notice">Version 1.14 · <a href="https://www.goatcounter.com/help/privacy" rel="noopener noreferrer" target="_blank">GoatCounter</a> wird für eine datenschutzfreundliche Besucherstatistik verwendet.</p>
+      <p class="f-notice">Version 1.15 · <a href="https://www.goatcounter.com/help/privacy" rel="noopener noreferrer" target="_blank">GoatCounter</a> wird für eine datenschutzfreundliche Besucherstatistik verwendet.</p>
     </div>
   </div>
 </footer>
@@ -661,7 +661,7 @@ function chartInf(){
     el('text',{x:x+bwid/2,y:h-10,'text-anchor':'middle','class':'ax'},svg,yr);
   });
   var ro=document.getElementById('inf-readout');
-  if(sel<2){ro.textContent='Für '+Y[sel]+' ist die Auswertung der Infektiosität nicht vorgenommen worden.';return}
+  if(sel<2){ro.textContent='Für '+Y[sel]+' ist die Auswertung der Infektiosität noch nicht vorgenommen worden.';return}
   var vv=infVals(sel);
   ro.textContent=Y[sel]+': '+vv[0]+' mikroskopisch offen, '+vv[1]+' kulturell offen, '+vv[2]+' geschlossen, '+vv[3]+' übrige von '+N[sel]+' Fällen.';
 }
